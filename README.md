@@ -10,7 +10,7 @@ API to interact with Epayco <https://api.epayco.co>
 
 As usual, you can install it using npm.
 
-```
+``
 $ npm i epayco-sdk-node
 ```
 
